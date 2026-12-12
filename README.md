@@ -142,3 +142,6 @@ The next release will feature an automated letterform synthesis engine:
 ## 👤 Author
 - **Madhav (Hiak-Harsha)**
 - GitHub: [@Hiak-Harsha](https://github.com/Hiak-Harsha)
+
+## 📜 License
+MIT License — see [LICENSE](LICENSE) for details.
